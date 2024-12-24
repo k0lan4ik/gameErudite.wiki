@@ -1,0 +1,1 @@
+Принимает строку word, динамический массив dictionary, целое число index. Ищет word в dictionary. Возвращает true если word был найден, в противном случае false. В index записывается позиция word в dictionary, если он есть, 
