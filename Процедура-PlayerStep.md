@@ -1,0 +1,3 @@
+Принимает переменную players типа [TPlayers](https://github.com/k0lan4ik/gameErudite/wiki/%D0%A2%D0%B8%D0%BF-TPlayers), строку bank, переменную dictionary типа [TWordDictionary](https://github.com/k0lan4ik/gameErudite/wiki/%D0%A2%D0%B8%D0%BF-TWordDictionary), цело число currentPlayer и целое число prevPlayer. Проводит один игровой ход. В players хранится информация о игроках. В bank банк оставшихся букв. В dictionary словарь допустимых слов. В currentPlayer номер игрока, совершающего ход. В prevPlayer номер предыдущего игрока.
+
+[![схема алгоритма](https://i.postimg.cc/kgd2WLBk/Player-Step.jpg)](https://postimg.cc/WhXpvWmn)
