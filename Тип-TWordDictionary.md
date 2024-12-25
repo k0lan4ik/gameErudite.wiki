@@ -1,0 +1,1 @@
+Массив строк (array of string).
