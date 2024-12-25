@@ -1,3 +1,3 @@
-Принимает строку word, динамический массив dictionary, целое число index. Ищет word в dictionary. Возвращает true если word был найден, в противном случае false. В index записывается позиция word в dictionary, если он есть. Если же word нет, в index записывается позиция первого слова, которое больше word.
+Принимает строку word, переменную dictionary типа , целое число index. Ищет word в dictionary. Возвращает true если word был найден, в противном случае false. В index записывается позиция word в dictionary, если он есть. Если же word нет, в index записывается позиция первого слова, которое больше word.
 
 [![схема алгоритма](https://i.postimg.cc/9M5qjrCQ/Check-Word-In-Dictionary.jpg)](https://postimg.cc/jWcjHqDp)
