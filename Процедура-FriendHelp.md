@@ -1,1 +1,1 @@
-Принимает переменную players типа 
+Принимает переменную players типа [TPlayers](https://github.com/k0lan4ik/gameErudite/wiki/%D0%A2%D0%B8%D0%BF-TPlayers) и целое число currentPlayer.
