@@ -1,0 +1,1 @@
+Принимает переменную players типа [TPlayers](https://github.com/k0lan4ik/gameErudite/wiki/%D0%A2%D0%B8%D0%BF-TPlayers), строку bank, целое число currentPlayer и строку SaveName. Сохраняет игру. В 
