@@ -1,5 +1,6 @@
 ```Delphi
-procedure Game(var players: TPlayers; var bank, SaveName: string; var dictionary:TWordDictionary;var currentplayer:integer);
+procedure Game(var players: TPlayers; var bank, SaveName: string; var dictionary:TWordDictionary;
+  var currentplayer:integer);
 ```
 
 |Название|Тип|Назначение|
