@@ -1,5 +1,6 @@
 ```Delphi
-procedure PlayerStep(var players: TPlayers; var bank: string; var dictionary: TWordDictionary; currentPlayer, prevPlayer: Byte);
+procedure PlayerStep(var players: TPlayers; var bank: string; var dictionary: TWordDictionary;
+  currentPlayer, prevPlayer: Byte);
 ```
 
 |Название|Тип|Назначение|
