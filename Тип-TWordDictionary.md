@@ -1,1 +1,5 @@
-Массив строк (array of string).
+```Delphi
+type
+  TWordDictionary = array of string;
+```
+Массив строк для хранения словаря слов
